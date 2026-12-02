@@ -11,3 +11,5 @@ cd spyk3-ultimat3-Bot-v1.0.0.0
  ```bash
 python spyk3-ultimat3-Bot-v1.0.0.0.py
 ``` 
+
+# 🌠 Star History
